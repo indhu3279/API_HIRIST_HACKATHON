@@ -82,14 +82,14 @@ export default function App() {
   return (
     <>
       <header className="flex min-h-13 flex-wrap items-center gap-x-4 gap-y-1 bg-navy px-4 py-1 text-white sm:px-8">
-        <span className="text-xl font-bold">Switch Radar</span>
+        <span className="text-xl font-bold">Career GPS</span>
         <span className="hidden rounded-full bg-amber-400 px-2.5 py-0.5 text-xs font-bold text-navy sm:inline">powered by Hirist data</span>
         <button type="button" aria-expanded={showActivity}
           className="ml-auto min-h-10 rounded-lg px-2 text-sm font-semibold text-white hover:bg-white/10"
-          onClick={() => setShowActivity(open => !open)}>{showActivity ? 'Back to Switch Radar' : 'API activity'}</button>
+          onClick={() => setShowActivity(open => !open)}>{showActivity ? 'Back to Career GPS' : 'API activity'}</button>
       </header>
       {showActivity && <ApiActivityScreen />}
-      <nav hidden={showActivity} ref={stepper} aria-label="Switch Radar steps" className="mx-auto flex w-fit max-w-full gap-2 overflow-x-auto px-4 py-3.5">
+      <nav hidden={showActivity} ref={stepper} aria-label="Career GPS steps" className="mx-auto flex w-fit max-w-full gap-2 overflow-x-auto px-4 py-3.5">
         {steps.map((label, index) => (
           <button key={label} aria-current={step === index ? 'step' : undefined}
             disabled={index > 0 && !confirmed} onClick={() => goTo(index)}
