@@ -106,7 +106,7 @@ function getClient(): Promise<Client> {
   const key = process.env.HIRIST_MCP_KEY?.trim();
   if (configuredUrl !== officialUrl || !key) throw new HiristError('HIRIST_UNAVAILABLE');
 
-  const client = new Client({ name: 'switch-radar', version: '0.1.0' });
+  const client = new Client({ name: 'career-gps', version: '0.1.0' });
   const transport = new StreamableHTTPClientTransport(new URL(configuredUrl), {
     requestInit: { headers: { Authorization: `Bearer ${key}` }, redirect: 'error' },
   });

@@ -1,6 +1,6 @@
-# Switch Radar
+# Career GPS
 
-Switch Radar turns an anonymized résumé into an editable profile and uses Hirist evidence to explore the market for your skills and potential career moves.
+Career GPS turns an anonymized résumé into an editable profile and uses Hirist evidence to explore the market for your skills and potential career moves.
 
 ## Run locally
 

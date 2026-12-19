@@ -18,7 +18,7 @@ async function requestApi<T>(path: string, options: RequestInit): Promise<T> {
   const envelope = await response.json().catch(() => null) as ApiResponse<T> | null;
   if (envelope && 'error' in envelope) throw new Error(envelope.error.message);
   if (!response.ok || !envelope || !('data' in envelope)) {
-    throw new Error('Switch Radar could not load this request. Try again.');
+    throw new Error('Career GPS could not load this request. Try again.');
   }
   return envelope.data;
 }

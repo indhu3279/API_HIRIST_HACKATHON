@@ -64,7 +64,7 @@ export function createTransitionsRouter(getHistory?: GetHistory): Router {
     const { profile, preferences } = parsed.data;
     const source = resolveProfileDomain(profile.currentDomain, profile.currentRole);
     if (!source) {
-      throw new ApiError(422, 'DOMAIN_UNRECOGNISED', 'Switch Radar could not match your role to a supported job function. Edit Current domain in your profile, for example Full-Stack Development, Data Engineering, or Functional / Technical Consulting.', false, 'currentDomain');
+      throw new ApiError(422, 'DOMAIN_UNRECOGNISED', 'Career GPS could not match your role to a supported job function. Edit Current domain in your profile, for example Full-Stack Development, Data Engineering, or Functional / Technical Consulting.', false, 'currentDomain');
     }
 
     const { signal, disconnected } = responseSignals(res, 90_000);
