@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: switch-radar
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: HIRIST_MCP_URL
+        value: https://www.hirist.com/hiristTechground/mcp
+      - key: HIRIST_MCP_KEY
+        sync: false
+      - key: DIVYAM_BASE_URL
+        sync: false
+      - key: DIVYAM_MODEL
+        sync: false
+      - key: DIVYAM_API_KEY
+        sync: false
