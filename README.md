@@ -32,3 +32,5 @@ Paste anonymized text and consent to extraction. Review the role, domain, experi
 The profile stays in memory for the session. Express strips identifiable contact fields before sending the resume for extraction. The application does not persist raw resumes or provider credentials. Share only an anonymized demo résumé.
 
 The shared API types live in `shared/api.ts`. Express routers use `server/src/http.ts` for response envelopes. Ticket screens share props in `client/src/feature-contract.ts`. Server modules can use `generateStructured` from `server/src/divyam.ts` with a throwing output validator.
+
+demo link: https://youtu.be/KnQ48kCxEF0?si=kUXFnbd3YRST1JqA
